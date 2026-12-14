@@ -29,7 +29,7 @@ Dans un contexte médical, le **recall** est la métrique prioritaire : rater un
 4. **Préparation** : One-Hot Encoding, split 80/20, imputation et standardisation apprises sur le train seulement (pas de fuite de données).
 5. **Modèles** : régression logistique, arbre de décision, Random Forest.
 6. **Évaluation** : accuracy, précision, recall, F1, matrice de confusion, validation croisée K-Fold (K = 5), diagnostic biais / variance.
-7. **Pour aller plus loin** : régularisation L1 / L2, Gradient Boosting.
+7. **Pour aller plus loin** : comparaison avec le Gradient Boosting (Boosting contre Bagging).
 
 ## Résultats
 
